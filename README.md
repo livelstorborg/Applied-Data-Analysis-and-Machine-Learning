@@ -1,4 +1,4 @@
-# FYS-STK4155 – Applied Data Analysis and Machine Learning (Autumn 2025)
+# Applied Data Analysis and Machine Learning (FYS-STK4155)
 
 This repository contains all three projects completed for FYS-STK4155 – Applied Data Analysis and Machine Learning at the University of Oslo. The course covers statistical data analysis and machine learning through project-based work, moving from classical regression to neural networks and physics-informed deep learning.
 
